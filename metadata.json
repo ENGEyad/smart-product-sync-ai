@@ -1,0 +1,6 @@
+{
+  "name": "مدير المنتجات",
+  "description": "تطبيق راقٍ لإدارة المنتجات وصورها ومزامنتها مع Google Drive و Excel باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
