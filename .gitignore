@@ -16,3 +16,9 @@ local.properties
 .env
 debug.keystore
 
+
+.vercel
+.env*
+
+next_app/node_modules
+next_app/.next
